@@ -42,4 +42,42 @@ At this point you should use a multimeter to test the voltages of each pin using
 | PUL+    | 3V      |
 
 
+You can now run the script to make the ENA- pin high:
 
+```
+python3 ena-high.py
+```
+
+The console will show the following:
+```
+setting ENA- : HIGH
+```
+
+You should now be able to read 3.3V from the ENA- pin, but the DIR- and PUL- should still be reading 3V.
+
+Now go ahead and set the DIR- pin high using this script
+
+```
+python3 dir-high.py 
+```
+
+The console will show the following:
+
+```
+setting DIR- : HIGH
+```
+
+The DIR- pin should now be high.
+
+Finally test the PUL- pin setting high (3.3V) by running the following script:
+```
+python3 pul-high.py
+```
+
+The console will show the following.  You can now check the voltage.  All pins should be reading 3.3V this point.
+
+```
+setting PUL- : HIGH
+```
+
+Provided that all of the above tests worked, you should be safe to connect the Raspberry Pi to the stepper motor driver.
