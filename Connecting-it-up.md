@@ -53,7 +53,7 @@ The console will show the following:
 setting ENA- : HIGH
 ```
 
-You should now be able to read 3.3V from the ENA- pin, but the DIR- and PUL- should still be reading 3V.
+You should now be able to read 3.3V from the ENA- pin, but the DIR- and PUL- should still be reading 0V.
 
 Now go ahead and set the DIR- pin high using this script
 
@@ -67,7 +67,7 @@ The console will show the following:
 setting DIR- : HIGH
 ```
 
-The DIR- pin should now be high.
+The DIR- pin should now be high (3.3V).
 
 Finally test the PUL- pin setting high (3.3V) by running the following script:
 ```
